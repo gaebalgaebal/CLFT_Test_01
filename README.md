@@ -1,6 +1,6 @@
 # CLFT: Camera-LiDAR Fusion Transformer
 
-이 프로젝트는 "Camera-LiDAR Fusion Transformer for Semantic Segmentation in Autonomous Driving" (IEEE Transactions on Intelligent Vehicles, 2024) 논문의 실험 환경을 제공합니다.
+이 프로젝트는 "Camera-LiDAR Fusion Transformer for Semantic Segmentation in Autonomous Driving" (IEEE Transactions on Intelligent Vehicles, 2024) 논문재현
 
 ## 프로젝트 개요
 
